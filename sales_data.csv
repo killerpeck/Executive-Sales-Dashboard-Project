@@ -1,0 +1,151 @@
+Order ID,Order Date,Ship Date,Customer ID,Customer Name,Segment,Region,Country,State,City,Product ID,Product Name,Category,Sub-Category,Sales,Quantity,Discount,Profit
+ORD-2022-0001,2022-01-03,2022-01-07,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-001,Staples,Office Supplies,Fasteners,14.62,2,0.00,6.87
+ORD-2022-0002,2022-01-05,2022-01-10,CUST-002,Ben Santos,Corporate,East,Philippines,Cebu,Cebu City,PROD-002,Fellowes PB500 Binding Machine,Office Supplies,Binding Machines,2084.00,3,0.20,391.08
+ORD-2022-0003,2022-01-08,2022-01-12,CUST-003,Carla Mendoza,Home Office,West,Philippines,Metro Manila,Manila,PROD-003,Samsung Chromebook,Technology,Computers,999.99,1,0.00,199.99
+ORD-2022-0004,2022-01-10,2022-01-15,CUST-004,Diego Cruz,Consumer,South,Philippines,Davao,Davao City,PROD-004,Nokia Smart Phone,Technology,Phones,375.00,1,0.10,68.75
+ORD-2022-0005,2022-01-12,2022-01-18,CUST-005,Elena Torres,Corporate,North,Philippines,Pampanga,Angeles City,PROD-005,Bush Classic Bookcase,Furniture,Bookcases,463.00,3,0.00,46.30
+ORD-2022-0006,2022-01-15,2022-01-20,CUST-006,Frank Lim,Consumer,West,Philippines,Metro Manila,Makati,PROD-006,Xerox 1967,Office Supplies,Paper,16.50,2,0.00,5.78
+ORD-2022-0007,2022-01-18,2022-01-23,CUST-007,Grace Tan,Corporate,East,Philippines,Cebu,Lapu-Lapu,PROD-007,HP LaserJet 3310 Copier,Technology,Copiers,1980.00,2,0.10,321.75
+ORD-2022-0008,2022-01-20,2022-01-25,CUST-008,Henry Dela Cruz,Home Office,South,Philippines,Davao,Tagum,PROD-008,Office Star Executive Chair,Furniture,Chairs,609.98,2,0.20,60.99
+ORD-2022-0009,2022-01-22,2022-01-27,CUST-009,Iris Villanueva,Consumer,North,Philippines,Bulacan,Malolos,PROD-009,Quartet Adjustable Easel,Office Supplies,Art,60.00,1,0.00,15.00
+ORD-2022-0010,2022-01-25,2022-01-30,CUST-010,Jose Garcia,Corporate,West,Philippines,Metro Manila,Pasig,PROD-010,Cisco TelePresence System,Technology,Phones,22638.48,1,0.00,4527.70
+ORD-2022-0011,2022-02-02,2022-02-07,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-011,Avery 50,Office Supplies,Labels,6.00,3,0.00,2.10
+ORD-2022-0012,2022-02-05,2022-02-10,CUST-011,Karen Bautista,Consumer,East,Philippines,Cebu,Cebu City,PROD-012,Logitech G Pro Wireless Mouse,Technology,Accessories,79.99,2,0.00,18.40
+ORD-2022-0013,2022-02-08,2022-02-13,CUST-012,Leo Ramos,Corporate,South,Philippines,Davao,Davao City,PROD-013,Hon Pagoda Stacking Chair,Furniture,Chairs,280.00,4,0.10,28.00
+ORD-2022-0014,2022-02-10,2022-02-15,CUST-003,Carla Mendoza,Home Office,West,Philippines,Metro Manila,Manila,PROD-014,Acco Pressboard Covers,Office Supplies,Binders,4.98,2,0.00,1.49
+ORD-2022-0015,2022-02-14,2022-02-19,CUST-013,Maria Soriano,Consumer,North,Philippines,Pampanga,San Fernando,PROD-015,Apple iPhone 13,Technology,Phones,899.00,1,0.00,134.85
+ORD-2022-0016,2022-02-18,2022-02-23,CUST-014,Nathan Flores,Corporate,West,Philippines,Metro Manila,Taguig,PROD-016,Fellowes Shredder,Office Supplies,Appliances,180.00,1,0.10,27.00
+ORD-2022-0017,2022-02-20,2022-02-25,CUST-005,Elena Torres,Corporate,North,Philippines,Pampanga,Angeles City,PROD-017,Canon EOS Rebel Camera,Technology,Cameras,649.99,1,0.00,97.50
+ORD-2022-0018,2022-02-22,2022-02-27,CUST-015,Olivia Pascual,Consumer,East,Philippines,Cebu,Mandaue,PROD-018,Global Troy Executive Chair,Furniture,Chairs,1219.98,2,0.00,243.99
+ORD-2022-0019,2022-03-01,2022-03-06,CUST-016,Patrick Navarro,Home Office,South,Philippines,Davao,Davao City,PROD-019,Plantronics Headset,Technology,Accessories,129.99,1,0.00,32.50
+ORD-2022-0020,2022-03-04,2022-03-09,CUST-017,Queenie Aguilar,Consumer,West,Philippines,Metro Manila,Mandaluyong,PROD-020,Xerox 4200 Paper,Office Supplies,Paper,55.00,5,0.00,19.25
+ORD-2022-0021,2022-03-07,2022-03-12,CUST-002,Ben Santos,Corporate,East,Philippines,Cebu,Cebu City,PROD-021,Dell OptiPlex Desktop,Technology,Computers,1299.99,2,0.10,195.00
+ORD-2022-0022,2022-03-10,2022-03-15,CUST-018,Ramon Castillo,Consumer,North,Philippines,Nueva Ecija,Cabanatuan,PROD-022,Artistic Wire Bookend,Office Supplies,Art,18.00,2,0.00,6.30
+ORD-2022-0023,2022-03-13,2022-03-18,CUST-019,Sandra Reyes,Corporate,South,Philippines,Davao,General Santos,PROD-023,HON 5400 Series Chair,Furniture,Chairs,399.99,3,0.20,40.00
+ORD-2022-0024,2022-03-16,2022-03-21,CUST-020,Thomas Uy,Home Office,West,Philippines,Metro Manila,Quezon City,PROD-024,Logitech Webcam Pro,Technology,Accessories,89.99,1,0.00,22.50
+ORD-2022-0025,2022-03-19,2022-03-24,CUST-021,Uma Jimenez,Consumer,East,Philippines,Cebu,Talisay,PROD-025,Eldon Fold-Up Bookcase,Furniture,Bookcases,219.98,1,0.00,43.99
+ORD-2022-0026,2022-03-22,2022-03-27,CUST-022,Victor Hernandez,Corporate,North,Philippines,Pampanga,Olongapo,PROD-026,Avery Laser Labels,Office Supplies,Labels,12.00,4,0.00,4.20
+ORD-2022-0027,2022-03-25,2022-03-30,CUST-023,Wendy Lopez,Consumer,South,Philippines,Davao,Davao City,PROD-027,Apple MacBook Air,Technology,Computers,1299.00,1,0.00,260.00
+ORD-2022-0028,2022-04-01,2022-04-06,CUST-024,Xavier Santos,Home Office,West,Philippines,Metro Manila,Makati,PROD-028,Bush Saratoga Collection Desk,Furniture,Tables,1399.99,1,0.10,209.99
+ORD-2022-0029,2022-04-04,2022-04-09,CUST-025,Yolanda Cruz,Consumer,East,Philippines,Cebu,Cebu City,PROD-029,3M Polarizing Task Lamp,Office Supplies,Appliances,120.00,2,0.00,36.00
+ORD-2022-0030,2022-04-07,2022-04-12,CUST-010,Jose Garcia,Corporate,West,Philippines,Metro Manila,Pasig,PROD-030,Samsung Galaxy Tab,Technology,Phones,549.99,3,0.10,82.50
+ORD-2022-0031,2022-04-10,2022-04-15,CUST-026,Zoe Dela Cruz,Consumer,North,Philippines,Bulacan,Meycauayan,PROD-031,Mead Composition Notebook,Office Supplies,Paper,4.50,6,0.00,1.58
+ORD-2022-0032,2022-04-13,2022-04-18,CUST-027,Aaron Reyes,Corporate,South,Philippines,Davao,Tagum,PROD-032,Bretford Mobi Laptop Cart,Furniture,Furnishings,1049.00,1,0.00,209.80
+ORD-2022-0033,2022-04-16,2022-04-21,CUST-028,Bella Torres,Home Office,East,Philippines,Cebu,Cebu City,PROD-033,Epson Stylus Printer,Technology,Machines,299.99,1,0.00,59.99
+ORD-2022-0034,2022-04-19,2022-04-24,CUST-029,Carlos Mendez,Consumer,West,Philippines,Metro Manila,Manila,PROD-034,Wilson Jones Ledger Binder,Office Supplies,Binders,14.98,3,0.00,5.24
+ORD-2022-0035,2022-04-22,2022-04-27,CUST-030,Diana Santos,Corporate,North,Philippines,Pampanga,Angeles City,PROD-035,Cisco IP Phone,Technology,Phones,319.00,5,0.10,47.85
+ORD-2022-0036,2022-05-01,2022-05-06,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-036,Eldon Expressions Desk,Furniture,Furnishings,49.00,2,0.00,9.80
+ORD-2022-0037,2022-05-04,2022-05-09,CUST-031,Edward Garcia,Consumer,East,Philippines,Cebu,Lapu-Lapu,PROD-037,HP Desktop Printer,Technology,Machines,549.00,1,0.00,109.80
+ORD-2022-0038,2022-05-07,2022-05-12,CUST-032,Fiona Lim,Corporate,South,Philippines,Davao,Davao City,PROD-038,Acme Staple Remover,Office Supplies,Fasteners,2.99,4,0.00,1.05
+ORD-2022-0039,2022-05-10,2022-05-15,CUST-033,George Tan,Home Office,North,Philippines,Pampanga,San Fernando,PROD-039,Bush Envoy Bookcase,Furniture,Bookcases,549.98,2,0.20,54.99
+ORD-2022-0040,2022-05-13,2022-05-18,CUST-034,Hannah Cruz,Consumer,West,Philippines,Metro Manila,Taguig,PROD-040,Jabra Headset,Technology,Accessories,149.99,2,0.00,37.50
+ORD-2022-0041,2022-05-16,2022-05-21,CUST-035,Ivan Flores,Corporate,East,Philippines,Cebu,Cebu City,PROD-041,Logitech Keyboard MK550,Technology,Accessories,49.99,3,0.00,12.50
+ORD-2022-0042,2022-05-19,2022-05-24,CUST-036,Julia Navarro,Consumer,South,Philippines,Davao,General Santos,PROD-042,Staple Binding Machine,Office Supplies,Binding Machines,299.00,1,0.10,44.85
+ORD-2022-0043,2022-05-22,2022-05-27,CUST-037,Kevin Pascual,Home Office,West,Philippines,Metro Manila,Pasig,PROD-043,SAFCO Tuff Stor Cabinet,Furniture,Storage,579.99,1,0.00,115.99
+ORD-2022-0044,2022-05-25,2022-05-30,CUST-038,Linda Aguilar,Consumer,North,Philippines,Nueva Ecija,Cabanatuan,PROD-044,HP EliteBook Laptop,Technology,Computers,1599.99,1,0.00,320.00
+ORD-2022-0045,2022-06-02,2022-06-07,CUST-039,Mike Castillo,Corporate,East,Philippines,Cebu,Mandaue,PROD-045,Avery Binder Covers,Office Supplies,Binders,9.50,5,0.00,3.33
+ORD-2022-0046,2022-06-05,2022-06-10,CUST-040,Nina Reyes,Consumer,South,Philippines,Davao,Davao City,PROD-046,Samsung Monitor 27in,Technology,Monitors,399.99,1,0.00,79.99
+ORD-2022-0047,2022-06-08,2022-06-13,CUST-041,Oscar Uy,Home Office,West,Philippines,Metro Manila,Mandaluyong,PROD-047,Realspace Magellan Desk,Furniture,Desks,399.99,1,0.10,59.99
+ORD-2022-0048,2022-06-11,2022-06-16,CUST-042,Paula Jimenez,Consumer,North,Philippines,Bulacan,Malolos,PROD-048,Dixon Ticonderoga Pencils,Office Supplies,Art,6.00,4,0.00,2.10
+ORD-2022-0049,2022-06-14,2022-06-19,CUST-043,Quentin Hernandez,Corporate,East,Philippines,Cebu,Cebu City,PROD-049,Dell XPS Desktop,Technology,Computers,1799.00,2,0.10,269.85
+ORD-2022-0050,2022-06-17,2022-06-22,CUST-044,Rosa Lopez,Consumer,South,Philippines,Davao,Tagum,PROD-050,Bretford Mobile TV Cart,Furniture,Furnishings,899.00,1,0.00,179.80
+ORD-2022-0051,2022-07-01,2022-07-06,CUST-045,Samuel Santos,Corporate,West,Philippines,Metro Manila,Makati,PROD-051,Cisco Webex System,Technology,Phones,4999.99,1,0.00,999.99
+ORD-2022-0052,2022-07-04,2022-07-09,CUST-046,Tina Cruz,Consumer,North,Philippines,Pampanga,Angeles City,PROD-052,Mead Five Star Notebook,Office Supplies,Paper,7.50,3,0.00,2.63
+ORD-2022-0053,2022-07-07,2022-07-12,CUST-047,Ursula Mendez,Home Office,East,Philippines,Cebu,Talisay,PROD-053,HON 4070 Series Cabinet,Furniture,Storage,899.00,1,0.00,179.80
+ORD-2022-0054,2022-07-10,2022-07-15,CUST-048,Vincent Torres,Consumer,South,Philippines,Davao,Davao City,PROD-054,Logitech MX Master Mouse,Technology,Accessories,99.99,1,0.00,25.00
+ORD-2022-0055,2022-07-13,2022-07-18,CUST-049,Wanda Garcia,Corporate,West,Philippines,Metro Manila,Quezon City,PROD-055,Staples Copy Paper,Office Supplies,Paper,35.00,10,0.00,12.25
+ORD-2022-0056,2022-07-16,2022-07-21,CUST-050,Xander Lim,Consumer,North,Philippines,Bulacan,Meycauayan,PROD-056,Apple iPad Air,Technology,Tablets,749.99,1,0.00,149.99
+ORD-2022-0057,2022-07-19,2022-07-24,CUST-051,Yvonne Tan,Home Office,East,Philippines,Cebu,Cebu City,PROD-057,Harbour Creations Chair,Furniture,Chairs,349.00,2,0.10,52.35
+ORD-2022-0058,2022-07-22,2022-07-27,CUST-052,Zachary Cruz,Consumer,South,Philippines,Davao,General Santos,PROD-058,Kensington Laptop Lock,Technology,Accessories,29.99,2,0.00,7.50
+ORD-2022-0059,2022-08-01,2022-08-06,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-059,GBC DocuBind Binder,Office Supplies,Binders,19.98,3,0.00,6.99
+ORD-2022-0060,2022-08-04,2022-08-09,CUST-010,Jose Garcia,Corporate,West,Philippines,Metro Manila,Pasig,PROD-060,Ativa AT-P8RL Shredder,Office Supplies,Appliances,380.00,1,0.10,57.00
+ORD-2022-0061,2022-08-07,2022-08-12,CUST-053,Amy Flores,Consumer,North,Philippines,Pampanga,San Fernando,PROD-061,Sony Bravia 55in TV,Technology,Electronics,1299.99,1,0.00,260.00
+ORD-2022-0062,2022-08-10,2022-08-15,CUST-054,Brian Navarro,Corporate,East,Philippines,Cebu,Cebu City,PROD-062,Advantus Map Pins,Office Supplies,Art,4.00,5,0.00,1.40
+ORD-2022-0063,2022-08-13,2022-08-18,CUST-055,Cynthia Pascual,Home Office,South,Philippines,Davao,Davao City,PROD-063,Sauder Bookcase,Furniture,Bookcases,199.99,1,0.00,39.99
+ORD-2022-0064,2022-08-16,2022-08-21,CUST-056,Derek Aguilar,Consumer,West,Philippines,Metro Manila,Manila,PROD-064,HP Sprocket Printer,Technology,Machines,129.99,2,0.00,32.50
+ORD-2022-0065,2022-08-19,2022-08-24,CUST-057,Emily Castillo,Corporate,North,Philippines,Nueva Ecija,Cabanatuan,PROD-065,Fellowes Storage Drawers,Office Supplies,Storage,49.99,3,0.00,17.50
+ORD-2022-0066,2022-09-01,2022-09-06,CUST-058,Felix Reyes,Consumer,East,Philippines,Cebu,Mandaue,PROD-066,Lenovo ThinkPad Laptop,Technology,Computers,1199.00,1,0.00,239.80
+ORD-2022-0067,2022-09-04,2022-09-09,CUST-059,Gloria Uy,Home Office,South,Philippines,Davao,Tagum,PROD-067,Lorell Lateral File Cabinet,Furniture,Storage,449.99,1,0.10,67.50
+ORD-2022-0068,2022-09-07,2022-09-12,CUST-060,Harold Jimenez,Consumer,West,Philippines,Metro Manila,Taguig,PROD-068,Apple AirPods Pro,Technology,Accessories,249.99,2,0.00,62.50
+ORD-2022-0069,2022-09-10,2022-09-15,CUST-061,Irene Hernandez,Corporate,North,Philippines,Pampanga,Olongapo,PROD-069,SAFCO Compact Bookcase,Furniture,Bookcases,169.00,2,0.00,33.80
+ORD-2022-0070,2022-09-13,2022-09-18,CUST-062,James Lopez,Consumer,East,Philippines,Cebu,Lapu-Lapu,PROD-070,Brother All-in-One Printer,Technology,Machines,199.99,1,0.00,39.99
+ORD-2022-0071,2022-10-01,2022-10-06,CUST-063,Kim Santos,Corporate,South,Philippines,Davao,Davao City,PROD-071,Staples Highlighters,Office Supplies,Art,8.99,6,0.00,3.15
+ORD-2022-0072,2022-10-04,2022-10-09,CUST-064,Lena Cruz,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-072,Aeron Office Chair,Furniture,Chairs,1299.99,1,0.00,260.00
+ORD-2022-0073,2022-10-07,2022-10-12,CUST-065,Marco Mendez,Home Office,North,Philippines,Bulacan,Malolos,PROD-073,Microsoft Surface Pro,Technology,Tablets,999.99,1,0.00,200.00
+ORD-2022-0074,2022-10-10,2022-10-15,CUST-066,Nora Torres,Consumer,East,Philippines,Cebu,Cebu City,PROD-074,Post-it Notes Variety Pack,Office Supplies,Paper,12.50,4,0.00,4.38
+ORD-2022-0075,2022-10-13,2022-10-18,CUST-067,Owen Garcia,Corporate,South,Philippines,Davao,General Santos,PROD-075,Balt Sturdy Table,Furniture,Tables,499.99,1,0.10,74.99
+ORD-2022-0076,2022-10-16,2022-10-21,CUST-068,Pamela Lim,Consumer,West,Philippines,Metro Manila,Mandaluyong,PROD-076,Sony WH Headphones,Technology,Accessories,349.99,1,0.00,87.50
+ORD-2022-0077,2022-10-19,2022-10-24,CUST-069,Quincy Tan,Home Office,North,Philippines,Pampanga,Angeles City,PROD-077,Lorell High-Back Chair,Furniture,Chairs,699.99,1,0.10,104.99
+ORD-2022-0078,2022-11-02,2022-11-07,CUST-070,Rita Cruz,Consumer,East,Philippines,Cebu,Cebu City,PROD-078,Staples Wireless Mouse,Technology,Accessories,24.99,3,0.00,6.25
+ORD-2022-0079,2022-11-05,2022-11-10,CUST-071,Steve Flores,Corporate,South,Philippines,Davao,Davao City,PROD-079,Iceberg Enterprises Bookcase,Furniture,Bookcases,249.99,1,0.00,49.99
+ORD-2022-0080,2022-11-08,2022-11-13,CUST-072,Teresa Navarro,Consumer,West,Philippines,Metro Manila,Pasig,PROD-080,HP OfficeJet Pro,Technology,Machines,349.99,1,0.00,69.99
+ORD-2022-0081,2022-11-11,2022-11-16,CUST-073,Ulric Pascual,Home Office,North,Philippines,Nueva Ecija,Cabanatuan,PROD-081,Fiskars Scissors,Office Supplies,Fasteners,8.99,2,0.00,3.15
+ORD-2022-0082,2022-11-14,2022-11-19,CUST-074,Vera Aguilar,Consumer,East,Philippines,Cebu,Mandaue,PROD-082,Lenovo IdeaPad Laptop,Technology,Computers,799.00,1,0.00,159.80
+ORD-2022-0083,2022-11-17,2022-11-22,CUST-075,Walter Castillo,Corporate,South,Philippines,Davao,Tagum,PROD-083,HON 800 Series Desk,Furniture,Desks,799.99,1,0.10,119.99
+ORD-2022-0084,2022-11-20,2022-11-25,CUST-076,Xena Reyes,Consumer,West,Philippines,Metro Manila,Makati,PROD-084,Canon PIXMA Printer,Technology,Machines,249.99,1,0.00,49.99
+ORD-2022-0085,2022-11-23,2022-11-28,CUST-077,Yale Uy,Home Office,North,Philippines,Pampanga,San Fernando,PROD-085,Global Upholstery Chair,Furniture,Chairs,499.99,2,0.20,49.99
+ORD-2022-0086,2022-12-01,2022-12-06,CUST-078,Zara Jimenez,Consumer,East,Philippines,Cebu,Talisay,PROD-086,Zebra Pen Highlighter,Office Supplies,Art,5.99,5,0.00,2.10
+ORD-2022-0087,2022-12-04,2022-12-09,CUST-079,Adam Hernandez,Corporate,South,Philippines,Davao,Davao City,PROD-087,Dell Inspiron Desktop,Technology,Computers,1099.00,2,0.10,164.85
+ORD-2022-0088,2022-12-07,2022-12-12,CUST-080,Beth Lopez,Consumer,West,Philippines,Metro Manila,Manila,PROD-088,Sauder Select Storage Cabinet,Furniture,Storage,299.99,1,0.00,59.99
+ORD-2022-0089,2022-12-10,2022-12-15,CUST-081,Chris Santos,Home Office,North,Philippines,Bulacan,Meycauayan,PROD-089,Poly Voyager Headset,Technology,Accessories,199.99,1,0.00,50.00
+ORD-2022-0090,2022-12-13,2022-12-18,CUST-082,Donna Cruz,Consumer,East,Philippines,Cebu,Cebu City,PROD-090,Rubbermaid Storage Bins,Office Supplies,Storage,24.99,3,0.00,8.75
+ORD-2023-0001,2023-01-05,2023-01-10,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-003,Samsung Chromebook,Technology,Computers,1099.99,1,0.00,219.99
+ORD-2023-0002,2023-01-08,2023-01-13,CUST-002,Ben Santos,Corporate,East,Philippines,Cebu,Cebu City,PROD-007,HP LaserJet 3310 Copier,Technology,Copiers,2180.00,2,0.10,381.15
+ORD-2023-0003,2023-01-11,2023-01-16,CUST-083,Eric Mendoza,Consumer,South,Philippines,Davao,Davao City,PROD-091,Parker Pen Set,Office Supplies,Art,29.99,2,0.00,10.50
+ORD-2023-0004,2023-01-14,2023-01-19,CUST-084,Faye Cruz,Corporate,West,Philippines,Metro Manila,Pasig,PROD-010,Cisco TelePresence System,Technology,Phones,24000.00,1,0.00,4800.00
+ORD-2023-0005,2023-01-17,2023-01-22,CUST-085,Gary Torres,Home Office,North,Philippines,Pampanga,Angeles City,PROD-005,Bush Classic Bookcase,Furniture,Bookcases,499.00,2,0.00,99.80
+ORD-2023-0006,2023-01-20,2023-01-25,CUST-086,Hazel Garcia,Consumer,East,Philippines,Cebu,Lapu-Lapu,PROD-012,Logitech G Pro Wireless Mouse,Technology,Accessories,89.99,2,0.00,22.50
+ORD-2023-0007,2023-02-02,2023-02-07,CUST-087,Ian Lim,Corporate,South,Philippines,Davao,General Santos,PROD-021,Dell OptiPlex Desktop,Technology,Computers,1399.99,3,0.10,210.00
+ORD-2023-0008,2023-02-05,2023-02-10,CUST-088,Julia Tan,Consumer,West,Philippines,Metro Manila,Taguig,PROD-018,Global Troy Executive Chair,Furniture,Chairs,1299.98,2,0.00,260.00
+ORD-2023-0009,2023-02-08,2023-02-13,CUST-089,Karl Cruz,Home Office,North,Philippines,Bulacan,Malolos,PROD-015,Apple iPhone 13,Technology,Phones,999.00,1,0.00,149.85
+ORD-2023-0010,2023-02-11,2023-02-16,CUST-090,Laura Flores,Corporate,East,Philippines,Cebu,Cebu City,PROD-049,Dell XPS Desktop,Technology,Computers,1899.00,2,0.10,284.85
+ORD-2023-0011,2023-02-14,2023-02-19,CUST-091,Mark Navarro,Consumer,South,Philippines,Davao,Davao City,PROD-046,Samsung Monitor 27in,Technology,Monitors,449.99,1,0.00,89.99
+ORD-2023-0012,2023-03-01,2023-03-06,CUST-092,Nina Pascual,Home Office,West,Philippines,Metro Manila,Manila,PROD-047,Realspace Magellan Desk,Furniture,Desks,449.99,1,0.10,67.50
+ORD-2023-0013,2023-03-04,2023-03-09,CUST-093,Oscar Aguilar,Consumer,North,Philippines,Pampanga,San Fernando,PROD-027,Apple MacBook Air,Technology,Computers,1399.00,1,0.00,280.00
+ORD-2023-0014,2023-03-07,2023-03-12,CUST-094,Petra Castillo,Corporate,East,Philippines,Cebu,Mandaue,PROD-051,Cisco Webex System,Technology,Phones,5299.99,1,0.00,1059.99
+ORD-2023-0015,2023-03-10,2023-03-15,CUST-095,Quinn Reyes,Consumer,South,Philippines,Davao,Tagum,PROD-072,Aeron Office Chair,Furniture,Chairs,1399.99,1,0.00,280.00
+ORD-2023-0016,2023-03-13,2023-03-18,CUST-096,Rina Uy,Home Office,West,Philippines,Metro Manila,Quezon City,PROD-073,Microsoft Surface Pro,Technology,Tablets,1099.99,1,0.00,220.00
+ORD-2023-0017,2023-04-02,2023-04-07,CUST-097,Sam Jimenez,Consumer,North,Philippines,Nueva Ecija,Cabanatuan,PROD-056,Apple iPad Air,Technology,Tablets,849.99,2,0.00,169.99
+ORD-2023-0018,2023-04-05,2023-04-10,CUST-098,Tara Hernandez,Corporate,East,Philippines,Cebu,Cebu City,PROD-044,HP EliteBook Laptop,Technology,Computers,1699.99,1,0.00,340.00
+ORD-2023-0019,2023-04-08,2023-04-13,CUST-099,Uma Lopez,Consumer,South,Philippines,Davao,Davao City,PROD-068,Apple AirPods Pro,Technology,Accessories,279.99,2,0.00,69.99
+ORD-2023-0020,2023-04-11,2023-04-16,CUST-100,Vince Santos,Corporate,West,Philippines,Metro Manila,Makati,PROD-082,Lenovo IdeaPad Laptop,Technology,Computers,899.00,2,0.00,179.80
+ORD-2023-0021,2023-04-14,2023-04-19,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-076,Sony WH Headphones,Technology,Accessories,379.99,1,0.00,94.99
+ORD-2023-0022,2023-05-01,2023-05-06,CUST-002,Ben Santos,Corporate,East,Philippines,Cebu,Cebu City,PROD-066,Lenovo ThinkPad Laptop,Technology,Computers,1299.00,2,0.00,259.80
+ORD-2023-0023,2023-05-04,2023-05-09,CUST-083,Eric Mendoza,Consumer,South,Philippines,Davao,Davao City,PROD-063,Sauder Bookcase,Furniture,Bookcases,229.99,1,0.00,45.99
+ORD-2023-0024,2023-05-07,2023-05-12,CUST-084,Faye Cruz,Corporate,West,Philippines,Metro Manila,Pasig,PROD-043,SAFCO Tuff Stor Cabinet,Furniture,Storage,629.99,1,0.00,125.99
+ORD-2023-0025,2023-05-10,2023-05-15,CUST-085,Gary Torres,Home Office,North,Philippines,Pampanga,Angeles City,PROD-083,HON 800 Series Desk,Furniture,Desks,849.99,1,0.10,127.50
+ORD-2023-0026,2023-05-13,2023-05-18,CUST-086,Hazel Garcia,Consumer,East,Philippines,Cebu,Lapu-Lapu,PROD-061,Sony Bravia 55in TV,Technology,Electronics,1399.99,1,0.00,279.99
+ORD-2023-0027,2023-06-01,2023-06-06,CUST-087,Ian Lim,Corporate,South,Philippines,Davao,General Santos,PROD-080,HP OfficeJet Pro,Technology,Machines,379.99,2,0.00,75.99
+ORD-2023-0028,2023-06-04,2023-06-09,CUST-088,Julia Tan,Consumer,West,Philippines,Metro Manila,Taguig,PROD-077,Lorell High-Back Chair,Furniture,Chairs,749.99,1,0.10,112.50
+ORD-2023-0029,2023-06-07,2023-06-12,CUST-089,Karl Cruz,Home Office,North,Philippines,Bulacan,Malolos,PROD-054,Logitech MX Master Mouse,Technology,Accessories,109.99,2,0.00,27.50
+ORD-2023-0030,2023-06-10,2023-06-15,CUST-090,Laura Flores,Corporate,East,Philippines,Cebu,Cebu City,PROD-033,Epson Stylus Printer,Technology,Machines,329.99,2,0.00,65.99
+ORD-2023-0031,2023-07-01,2023-07-06,CUST-091,Mark Navarro,Consumer,South,Philippines,Davao,Davao City,PROD-088,Sauder Select Storage Cabinet,Furniture,Storage,329.99,1,0.00,65.99
+ORD-2023-0032,2023-07-04,2023-07-09,CUST-092,Nina Pascual,Home Office,West,Philippines,Metro Manila,Manila,PROD-084,Canon PIXMA Printer,Technology,Machines,279.99,1,0.00,55.99
+ORD-2023-0033,2023-07-07,2023-07-12,CUST-093,Oscar Aguilar,Consumer,North,Philippines,Pampanga,Angeles City,PROD-037,HP Desktop Printer,Technology,Machines,599.00,1,0.00,119.80
+ORD-2023-0034,2023-07-10,2023-07-15,CUST-094,Petra Castillo,Corporate,East,Philippines,Cebu,Mandaue,PROD-002,Fellowes PB500 Binding Machine,Office Supplies,Binding Machines,2199.00,2,0.20,401.08
+ORD-2023-0035,2023-07-13,2023-07-18,CUST-095,Quinn Reyes,Consumer,South,Philippines,Davao,Tagum,PROD-019,Plantronics Headset,Technology,Accessories,149.99,2,0.00,37.50
+ORD-2023-0036,2023-08-01,2023-08-06,CUST-096,Rina Uy,Home Office,West,Philippines,Metro Manila,Quezon City,PROD-067,Lorell Lateral File Cabinet,Furniture,Storage,499.99,1,0.10,74.99
+ORD-2023-0037,2023-08-04,2023-08-09,CUST-097,Sam Jimenez,Consumer,North,Philippines,Nueva Ecija,Cabanatuan,PROD-041,Logitech Keyboard MK550,Technology,Accessories,59.99,4,0.00,14.99
+ORD-2023-0038,2023-08-07,2023-08-12,CUST-098,Tara Hernandez,Corporate,East,Philippines,Cebu,Cebu City,PROD-087,Dell Inspiron Desktop,Technology,Computers,1199.00,2,0.10,179.85
+ORD-2023-0039,2023-08-10,2023-08-15,CUST-099,Uma Lopez,Consumer,South,Philippines,Davao,Davao City,PROD-075,Balt Sturdy Table,Furniture,Tables,549.99,1,0.10,82.50
+ORD-2023-0040,2023-08-13,2023-08-18,CUST-100,Vince Santos,Corporate,West,Philippines,Metro Manila,Makati,PROD-064,HP Sprocket Printer,Technology,Machines,149.99,3,0.00,37.50
+ORD-2023-0041,2023-09-01,2023-09-06,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-089,Poly Voyager Headset,Technology,Accessories,219.99,1,0.00,54.99
+ORD-2023-0042,2023-09-04,2023-09-09,CUST-083,Eric Mendoza,Consumer,South,Philippines,Davao,Davao City,PROD-079,Iceberg Enterprises Bookcase,Furniture,Bookcases,269.99,1,0.00,53.99
+ORD-2023-0043,2023-09-07,2023-09-12,CUST-084,Faye Cruz,Corporate,West,Philippines,Metro Manila,Pasig,PROD-060,Ativa AT-P8RL Shredder,Office Supplies,Appliances,420.00,1,0.10,63.00
+ORD-2023-0044,2023-09-10,2023-09-15,CUST-085,Gary Torres,Home Office,North,Philippines,Pampanga,Angeles City,PROD-032,Bretford Mobi Laptop Cart,Furniture,Furnishings,1099.00,1,0.00,219.80
+ORD-2023-0045,2023-09-13,2023-09-18,CUST-086,Hazel Garcia,Consumer,East,Philippines,Cebu,Lapu-Lapu,PROD-040,Jabra Headset,Technology,Accessories,169.99,2,0.00,42.50
+ORD-2023-0046,2023-10-02,2023-10-07,CUST-087,Ian Lim,Corporate,South,Philippines,Davao,General Santos,PROD-035,Cisco IP Phone,Technology,Phones,359.00,5,0.10,53.85
+ORD-2023-0047,2023-10-05,2023-10-10,CUST-088,Julia Tan,Consumer,West,Philippines,Metro Manila,Taguig,PROD-008,Office Star Executive Chair,Furniture,Chairs,679.98,2,0.20,67.99
+ORD-2023-0048,2023-10-08,2023-10-13,CUST-089,Karl Cruz,Home Office,North,Philippines,Bulacan,Malolos,PROD-085,Global Upholstery Chair,Furniture,Chairs,549.99,2,0.20,54.99
+ORD-2023-0049,2023-10-11,2023-10-16,CUST-090,Laura Flores,Corporate,East,Philippines,Cebu,Cebu City,PROD-062,Advantus Map Pins,Office Supplies,Art,5.00,6,0.00,1.75
+ORD-2023-0050,2023-10-14,2023-10-19,CUST-091,Mark Navarro,Consumer,South,Philippines,Davao,Davao City,PROD-003,Samsung Chromebook,Technology,Computers,1149.99,1,0.00,229.99
+ORD-2023-0051,2023-11-01,2023-11-06,CUST-092,Nina Pascual,Home Office,West,Philippines,Metro Manila,Manila,PROD-028,Bush Saratoga Collection Desk,Furniture,Tables,1499.99,1,0.10,225.00
+ORD-2023-0052,2023-11-04,2023-11-09,CUST-093,Oscar Aguilar,Consumer,North,Philippines,Pampanga,Angeles City,PROD-073,Microsoft Surface Pro,Technology,Tablets,1149.99,1,0.00,229.99
+ORD-2023-0053,2023-11-07,2023-11-12,CUST-094,Petra Castillo,Corporate,East,Philippines,Cebu,Mandaue,PROD-044,HP EliteBook Laptop,Technology,Computers,1749.99,2,0.00,350.00
+ORD-2023-0054,2023-11-10,2023-11-15,CUST-095,Quinn Reyes,Consumer,South,Philippines,Davao,Tagum,PROD-076,Sony WH Headphones,Technology,Accessories,399.99,1,0.00,99.99
+ORD-2023-0055,2023-11-13,2023-11-18,CUST-096,Rina Uy,Home Office,West,Philippines,Metro Manila,Quezon City,PROD-027,Apple MacBook Air,Technology,Computers,1449.00,1,0.00,289.80
+ORD-2023-0056,2023-12-01,2023-12-06,CUST-097,Sam Jimenez,Consumer,North,Philippines,Nueva Ecija,Cabanatuan,PROD-056,Apple iPad Air,Technology,Tablets,899.99,2,0.00,179.99
+ORD-2023-0057,2023-12-04,2023-12-09,CUST-098,Tara Hernandez,Corporate,East,Philippines,Cebu,Cebu City,PROD-010,Cisco TelePresence System,Technology,Phones,23500.00,1,0.00,4700.00
+ORD-2023-0058,2023-12-07,2023-12-12,CUST-099,Uma Lopez,Consumer,South,Philippines,Davao,Davao City,PROD-072,Aeron Office Chair,Furniture,Chairs,1349.99,1,0.00,269.99
+ORD-2023-0059,2023-12-10,2023-12-15,CUST-100,Vince Santos,Corporate,West,Philippines,Metro Manila,Makati,PROD-083,HON 800 Series Desk,Furniture,Desks,899.99,1,0.10,134.99
+ORD-2023-0060,2023-12-13,2023-12-18,CUST-001,Alice Reyes,Consumer,West,Philippines,Metro Manila,Quezon City,PROD-051,Cisco Webex System,Technology,Phones,5499.99,1,0.00,1099.99
